@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "S9PjjbdfQgU=",
+  "success": true,
+  "projectFilePath": "/Users/minthukha/Downloads/AwsS3StorageApi/AwsS3StorageApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/minthukha/.nuget/packages/awssdk.core/4.0.102.14/awssdk.core.4.0.102.14.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/awssdk.extensions.netcore.setup/4.0.102.7/awssdk.extensions.netcore.setup.4.0.102.7.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/awssdk.s3/4.0.104.6/awssdk.s3.4.0.104.6.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/microsoft.aspnetcore.openapi/10.0.14/microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/microsoft.openapi/2.12.2/microsoft.openapi.2.12.2.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/scalar.aspnetcore/2.18.7/scalar.aspnetcore.2.18.7.nupkg.sha512",
+    "/Users/minthukha/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.3.1/swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+  ],
+  "logs": []
+}

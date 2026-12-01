@@ -1,0 +1,5 @@
+bin/
+obj/
+.idea/
+appsettings.Development.json
+appsettings.jsonappsettings.json

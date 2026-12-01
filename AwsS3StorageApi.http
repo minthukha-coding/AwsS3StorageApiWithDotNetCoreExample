@@ -1,0 +1,17 @@
+@AwsS3StorageApi_HostAddress = http://localhost:5080
+
+### List all uploaded files
+GET {{AwsS3StorageApi_HostAddress}}/api/storage/files
+Accept: application/json
+
+### List only images
+GET {{AwsS3StorageApi_HostAddress}}/api/storage/files?prefix=images
+Accept: application/json
+
+### List only videos
+GET {{AwsS3StorageApi_HostAddress}}/api/storage/files?prefix=videos
+Accept: application/json
+
+### Get Presigned URL for a specific key
+GET {{AwsS3StorageApi_HostAddress}}/api/storage/presigned-url?key=images/2026/11/08/sample.jpg&expiryMinutes=60
+Accept: application/json
